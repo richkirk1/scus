@@ -1,0 +1,20 @@
+{
+  "name": "soundcloud-search-plus",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Engagement-reranked SoundCloud track search, built with Hono + Bun.",
+  "scripts": {
+    "dev": "bun run --hot src/index.tsx",
+    "start": "bun run src/index.tsx",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.1.0",
+    "typescript": "^5.5.0"
+  }
+}
